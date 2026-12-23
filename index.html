@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAKA GROUP</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #172238;
+}
+header {
+  background: #101b30;
+  color: white;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo {
+  font-size: 30px;
+  letter-spacing: 5px;
+  color: #d6b878;
+  font-weight: bold;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+}
+.hero {
+  background: #172943;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 { font-size: 48px; }
+.hero span { color: #d6b878; }
+.hero p { line-height: 1.8; }
+.areas {
+  padding: 60px 8%;
+  text-align: center;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+.card {
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  text-align: left;
+}
+.card h3 { color: #b08d4b; }
+.card p { line-height: 1.7; color: #657080; }
+.about {
+  background: #f3f4f6;
+  padding: 60px 10%;
+  text-align: center;
+  line-height: 1.8;
+}
+.contact {
+  padding: 50px 20px;
+  text-align: center;
+}
+footer {
+  background: #101b30;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+@media(max-width:600px) {
+  .hero h1 { font-size: 34px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">JAKA</div>
+<nav>
+<a href="#inicio">Início</a>
+<a href="#areas">Áreas</a>
+<a href="#sobre">Sobre</a>
+<a href="#contactos">Contactos</a>
+</nav>
+</header>
+
+<section class="hero" id="inicio">
+<h1>JAKA <span>GROUP</span></h1>
+<p>Um grupo, três horizontes.<br>
+Inovação, oportunidades e elegância.</p>
+</section>
+
+<section class="areas" id="areas">
+<h2>As nossas áreas de atuação</h2>
+<p>Três setores. Uma visão de crescimento.</p>
+<div class="cards">
+
+<div class="card">
+<h3>JAKA Imobiliária</h3>
+<p>Compra, venda e arrendamento de imóveis. Criamos oportunidades para novos espaços.</p>
+</div>
+
+<div class="card">
+<h3>JAKA Technology</h3>
+<p>Tecnologia, inovação e soluções digitais para pessoas e empresas.</p>
+</div>
+
+<div class="card">
+<h3>JAKA Moda</h3>
+<p>Moda feminina, vestidos e elegância para valorizar o teu estilo.</p>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="sobre">
+<h2>Sobre a JAKA</h2>
+<p>A JAKA é uma marca empreendedora com atuação em diferentes setores. A nossa missão é criar oportunidades, oferecer soluções e desenvolver negócios com qualidade, confiança e inovação.</p>
+</section>
+
+<section class="contact" id="contactos">
+<h2>Entre em contacto</h2>
+<p>Angola</p>
+<p>WhatsApp: [Adicionar contacto]</p>
+<p>Email: [Adicionar email]</p>
+</section>
+
+<footer>
+© 2026 JAKA. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
