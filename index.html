@@ -2,148 +2,316 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JAKA GROUP | Excelência e Inovação</title>
-<meta name="description" content="JAKA GROUP: imobiliária, tecnologia e moda. Três áreas, uma visão de futuro.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAKA GROUP | Soluções e Negócios</title>
+  <meta name="description" content="JAKA GROUP: mudanças e transportes, tecnologia e moda. Conheça os nossos serviços e contacte-nos pelo WhatsApp.">
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#172238;background:#fff}
-header{
- background:#101b30;color:white;padding:22px 7%;
- display:flex;justify-content:space-between;
- align-items:center;flex-wrap:wrap;gap:18px
-}
-.logo{font-size:30px;font-weight:bold;letter-spacing:6px;color:#d6b878}
-.logo small{display:block;font-size:9px;letter-spacing:4px;color:white;margin-top:5px}
-nav{display:flex;gap:22px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:13px}
-nav a:hover{color:#d6b878}
-.hero{
- background:linear-gradient(120deg,#101b30,#263d5c);
- color:white;text-align:center;padding:110px 20px
-}
-.hero .tag{color:#d6b878;letter-spacing:4px;font-size:12px}
-.hero h1{font-size:55px;letter-spacing:5px;margin:25px 0}
-.hero h1 span{color:#d6b878}
-.hero p{font-size:17px;line-height:1.8;max-width:650px;margin:auto;color:#e2e6ed}
-.hero a,.card a{
- display:inline-block;margin-top:30px;padding:14px 28px;
- background:#d6b878;color:#101b30;text-decoration:none;
- font-weight:bold;border-radius:3px;font-size:13px
-}
-section{padding:75px 8%}
-.heading{text-align:center;margin-bottom:45px}
-.heading small{color:#a78343;letter-spacing:3px}
-.heading h2{font-size:32px;margin:15px 0}
-.heading p{color:#718096;line-height:1.7}
-.cards{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:25px
-}
-.card{
- border:1px solid #e5e7eb;padding:35px 28px;
- border-radius:8px;transition:.3s;background:white
-}
-.card:hover{transform:translateY(-5px);box-shadow:0 12px 30px #101b3015}
-.number{color:#d6b878;font-size:30px;font-weight:bold}
-.card h3{margin:20px 0 14px;font-size:23px;color:#101b30}
-.card p{color:#718096;line-height:1.8;font-size:14px}
-.card a{margin-top:22px}
-.about{background:#f5f6f8;text-align:center}
-.about p{max-width:750px;margin:20px auto;color:#647084;line-height:2}
-.contact{text-align:center}
-.contact p{color:#718096;line-height:2}
-footer{background:#101b30;color:white;text-align:center;padding:30px 15px}
-footer strong{color:#d6b878;letter-spacing:3px}
-footer p{margin-top:12px;font-size:12px;color:#c2c8d2}
-@media(max-width:600px){
- header{justify-content:center;text-align:center}
- nav{justify-content:center;gap:13px}
- .hero{padding:75px 18px}
- .hero h1{font-size:36px}
- section{padding:55px 6%}
- .heading h2{font-size:27px}
-}
-</style>
+  <style>
+    :root {
+      --navy: #101d35;
+      --navy-light: #1b2d4d;
+      --gold: #c6a66b;
+      --white: #ffffff;
+      --light: #f5f6f8;
+      --text: #263247;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background: var(--white);
+    }
+
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 20px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .logo span { color: var(--gold); }
+
+    nav { display: flex; flex-wrap: wrap; gap: 20px; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      background: linear-gradient(120deg, #101d35, #243b60);
+      color: white;
+      padding: 95px 7%;
+      text-align: center;
+    }
+
+    .hero .eyebrow {
+      color: var(--gold);
+      letter-spacing: 4px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.15;
+      margin: 18px auto;
+      max-width: 850px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      color: #e1e7f0;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      text-decoration: none;
+      padding: 13px 25px;
+      border-radius: 4px;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    .button.outline {
+      background: transparent;
+      color: white;
+      border: 1px solid var(--gold);
+    }
+
+    section { padding: 70px 7%; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-title span {
+      color: #a3834d;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .section-title h2 {
+      color: var(--navy);
+      font-size: 32px;
+      margin-top: 8px;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .businesses {
+      background: var(--light);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 25px;
+      border-top: 4px solid var(--gold);
+      border-radius: 5px;
+      box-shadow: 0 8px 25px rgba(16, 29, 53, .07);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .card .number {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .card h3 {
+      color: var(--navy);
+      font-size: 22px;
+      margin: 12px 0;
+    }
+
+    .card p { margin-bottom: 18px; }
+
+    .card ul {
+      padding-left: 20px;
+      margin-bottom: 22px;
+    }
+
+    .card li { margin-bottom: 7px; }
+
+    .card .button {
+      margin: auto 0 0;
+    }
+
+    .about {
+      text-align: center;
+      background: white;
+    }
+
+    .about p {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .contact {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 { font-size: 32px; margin-bottom: 12px; }
+    .contact p { color: #d9e0eb; margin-bottom: 18px; }
+
+    footer {
+      background: #0a1426;
+      color: #cbd2df;
+      padding: 25px 7%;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer strong { color: var(--gold); }
+
+    @media (max-width: 850px) {
+      .cards { grid-template-columns: 1fr; }
+      header { justify-content: center; text-align: center; }
+      nav { justify-content: center; }
+      .hero { padding: 70px 6%; }
+      section { padding: 55px 6%; }
+    }
+  </style>
 </head>
+
 <body>
 
 <header>
- <div class="logo">JAKA<small>GROUP</small></div>
- <nav>
-  <a href="#inicio">Início</a>
-  <a href="#areas">Áreas de atuação</a>
-  <a href="#sobre">Sobre nós</a>
-  <a href="#contactos">Contactos</a>
- </nav>
+  <div class="logo">JAKA <span>GROUP</span></div>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#areas">Nossas áreas</a>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
 </header>
 
 <main>
-<section class="hero" id="inicio">
- <div class="tag">UM GRUPO · TRÊS HORIZONTES</div>
- <h1>JAKA <span>GROUP</span></h1>
- <p>Construímos oportunidades, desenvolvemos soluções e valorizamos o futuro através da inovação, do empreendedorismo e da excelência.</p>
- <a href="#areas">CONHEÇA AS NOSSAS ÁREAS</a>
-</section>
+  <section class="hero" id="inicio">
+    <div class="eyebrow">JAKA GROUP</div>
+    <h1>Soluções que aproximam ideias, pessoas e oportunidades.</h1>
+    <p>
+      Um grupo de negócios com actuação em mudanças e transportes,
+      tecnologia e moda. Conheça as nossas áreas e fale connosco.
+    </p>
+    <a class="button" href="#areas">Conhecer as nossas áreas</a>
+    <a class="button outline" href="https://wa.me/244952901441?text=Olá%2C%20gostaria%20de%20conhecer%20a%20JAKA%20GROUP." target="_blank" rel="noopener">Falar connosco</a>
+  </section>
 
-<section id="areas">
- <div class="heading">
-  <small>O UNIVERSO JAKA</small>
-  <h2>Três áreas. Uma visão.</h2>
-  <p>Conheça os setores que fazem parte do nosso grupo.</p>
- </div>
+  <section class="businesses" id="areas">
+    <div class="section-title">
+      <span>O que fazemos</span>
+      <h2>As nossas áreas de negócio</h2>
+    </div>
 
- <div class="cards">
-  <article class="card">
-   <div class="number">01</div>
-   <h3>JAKA Imobiliária</h3>
-   <p>Soluções imobiliárias, compra, venda e arrendamento. Oportunidades para encontrar o espaço certo para cada projeto.</p>
-   <a href="#contactos">Saber mais</a>
-  </article>
+    <div class="cards">
 
-  <article class="card">
-   <div class="number">02</div>
-   <h3>JAKA Technology</h3>
-   <p>Tecnologia, inovação e soluções digitais. Ideias e ferramentas para transformar desafios em oportunidades.</p>
-   <a href="#contactos">Saber mais</a>
-  </article>
+      <article class="card">
+        <div class="number">01 — TRANSPORTE</div>
+        <h3>JAKA Mudanças &amp; Transportes</h3>
+        <p>Organizamos soluções de transporte para ajudar pessoas e empresas nas suas mudanças e necessidades logísticas.</p>
+        <ul>
+          <li>Mudanças residenciais</li>
+          <li>Mudanças de escritórios</li>
+          <li>Transporte de móveis e equipamentos</li>
+          <li>Transporte de mercadorias</li>
+          <li>Apoio na organização de mudanças</li>
+        </ul>
+        <a class="button" href="https://wa.me/244952901441?text=Olá%2C%20pretendo%20solicitar%20um%20serviço%20de%20mudança%20ou%20transporte." target="_blank" rel="noopener">Solicitar serviço</a>
+      </article>
 
-  <article class="card">
-   <div class="number">03</div>
-   <h3>JAKA Moda</h3>
-   <p>Moda feminina, vestidos e elegância. Uma expressão de estilo, personalidade e sofisticação.</p>
-   <a href="#contactos">Saber mais</a>
-  </article>
- </div>
-</section>
+      <article class="card">
+        <div class="number">02 — TECNOLOGIA</div>
+        <h3>JAKA Technology</h3>
+        <p>Soluções tecnológicas e digitais orientadas para facilitar processos, desenvolver ideias e apoiar negócios.</p>
+        <ul>
+          <li>Soluções digitais</li>
+          <li>Apoio tecnológico</li>
+          <li>Desenvolvimento de projectos</li>
+          <li>Inovação e apoio a negócios</li>
+        </ul>
+        <a class="button" href="https://wa.me/244952901441?text=Olá%2C%20gostaria%20de%20informações%20sobre%20a%20JAKA%20Technology." target="_blank" rel="noopener">Conhecer serviços</a>
+      </article>
 
-<section class="about" id="sobre">
- <div class="heading">
-  <small>A NOSSA IDENTIDADE</small>
-  <h2>Sobre a JAKA</h2>
- </div>
- <p>A JAKA é uma marca empresarial com uma visão diversificada e empreendedora. Atuamos em três setores distintos, unidos pelo compromisso com a qualidade, a inovação e a criação de oportunidades.</p>
-</section>
+      <article class="card">
+        <div class="number">03 — MODA</div>
+        <h3>JAKA Moda</h3>
+        <p>Elegância e estilo para momentos especiais, com opções de venda e aluguer de vestidos e acessórios.</p>
+        <ul>
+          <li>Vestidos de noiva</li>
+          <li>Vestidos de cerimónia</li>
+          <li>Venda e aluguer de vestidos</li>
+          <li>Acessórios de moda</li>
+        </ul>
+        <a class="button" href="https://wa.me/244952901441?text=Olá%2C%20gostaria%20de%20conhecer%20os%20vestidos%20e%20acessórios%20da%20JAKA%20Moda." target="_blank" rel="noopener">Ver opções</a>
+      </article>
 
-<section class="contact" id="contactos">
- <div class="heading">
-  <small>ESTAMOS DISPONÍVEIS</small>
-  <h2>Vamos construir oportunidades?</h2>
-  <p>Entre em contacto com a JAKA GROUP.</p>
- </div>
- <p>Angola</p>
- <p>WhatsApp: Contacto a adicionar</p>
- <p>Email: Endereço a adicionar</p>
-</section>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <div class="section-title">
+      <span>A nossa identidade</span>
+      <h2>Sobre a JAKA GROUP</h2>
+    </div>
+    <p>
+      A JAKA GROUP reúne diferentes áreas de negócio sob uma identidade
+      comum. Trabalhamos para apresentar soluções práticas, serviços
+      acessíveis e oportunidades em sectores distintos, com compromisso,
+      profissionalismo e atenção às necessidades de cada cliente.
+    </p>
+  </section>
+
+  <section class="contact" id="contacto">
+    <h2>Vamos conversar?</h2>
+    <p>Entre em contacto connosco para solicitar informações ou conhecer os nossos serviços.</p>
+    <a class="button" href="https://wa.me/244952901441?text=Olá%2C%20entrei%20em%20contacto%20através%20do%20site%20da%20JAKA%20GROUP." target="_blank" rel="noopener">Contactar pelo WhatsApp</a>
+    <p style="margin-top:18px;">WhatsApp: +244 952 901 441</p>
+    <p>Angola</p>
+  </section>
 </main>
 
 <footer>
- <strong>JAKA GROUP</strong>
- <p>Um grupo. Três horizontes.</p>
- <p>© 2026 JAKA GROUP. Todos os direitos reservados.</p>
+  <strong>JAKA GROUP</strong> — Soluções e Negócios<br>
+  © 2026 JAKA GROUP. Todos os direitos reservados.
 </footer>
 
 </body>
